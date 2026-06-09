@@ -430,7 +430,7 @@
 
 // export default WhyChooseUs;
 
-import React from 'react';
+// import React from 'react';
 import DumbleRolate from "../assets/DUMBLE ROLATE.png";
 
 const WhyChooseUs = () => {

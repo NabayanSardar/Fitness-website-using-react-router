@@ -8,7 +8,7 @@
 
 // export default Footer
 
-import React from "react";
+// import React from "react";
 import logo from "../assets/LOGO (2).png";
 
 const Footer = () => {

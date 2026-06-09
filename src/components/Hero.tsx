@@ -1,4 +1,4 @@
-import React from 'react';
+// import React from 'react';
 import homeImg from "../assets/studio-portrait-bearded-brutal-male-isolated-gray-background 1.png";
 
 const Hero = () => {

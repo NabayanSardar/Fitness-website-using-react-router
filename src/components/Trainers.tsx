@@ -1,4 +1,4 @@
-import React from 'react';
+// import React from 'react';
 
 import DumbleRolate from "../assets/DUMBLE ROLATE.png";
 import trainer1 from '../assets/trainer1.png';

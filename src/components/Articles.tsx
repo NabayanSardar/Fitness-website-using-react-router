@@ -1,4 +1,4 @@
-import React from 'react';
+// import React from 'react';
 
 import jasmineImg from '../assets/IMAGE.png';
 import marcoImg from '../assets/IMAGE (1).png';

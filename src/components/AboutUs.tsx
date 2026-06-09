@@ -113,7 +113,7 @@
 
 // export default AboutUs;
 
-import React from "react";
+// import React from "react";
 import CardHover0 from "../assets/CARD HOVER (0).png";
 import CardHover1 from "../assets/CARD HOVER (1).png";
 import CardHover2 from "../assets/CARD HOVER (2).png";

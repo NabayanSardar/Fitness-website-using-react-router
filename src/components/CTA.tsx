@@ -52,7 +52,7 @@
 
 // export default MembershipOffer;
 
-import React from 'react';
+// import React from 'react';
 // Make sure this file exists in your assets directory exactly as spelled
 import MembershipBg from "../assets/MEMBERSHIP.png";
 
